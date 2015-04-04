@@ -29,3 +29,6 @@ Welcome to the Adopcion-Libre wiki!
 ### 4 Configurar widgets: 	
   + inicio sesión: dejar solo el campo meta los demas quitarlos.
   + Busqueda: Agregar el widget Advanced-search-widget.
+
+### 5 Configurar el numero de post por pagina
+ ir a ajustes -> lectura -> Número máximo de entradas a mostrar en el sitio debe ser 9.
