@@ -1,4 +1,4 @@
-Welcome to the Adopcion-Libre wiki!
+# Adopción-Libre wiki!
 
 ## Configurar el tema de Servicio comunitario:
 
@@ -21,7 +21,7 @@ Welcome to the Adopcion-Libre wiki!
     + Mascotas encontradas 
     + Mascotas perdidas 
   + Ubicación: menú top
- +Menú 3:
+ + Menú 3:
   + Links:
     + Inicio
     + Adopta un amigo 
