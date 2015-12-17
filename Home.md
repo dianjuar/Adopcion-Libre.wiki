@@ -21,6 +21,13 @@ Welcome to the Adopcion-Libre wiki!
     + Mascotas encontradas 
     + Mascotas perdidas 
   + Ubicación: menú top
+ +Menú 3:
+  + Links:
+    + Inicio
+    + Adopta un amigo 
+    + Mascotas encontradas 
+    + Mascotas perdidas 
+  + Ubicación: menú footer
 
 ### 3 Plugins necesarios:
  + Imágenes en campos personalizados
